@@ -1,4 +1,4 @@
-const DOWNLOAD_LATEST = "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/latest/download/YuraRBMonitor_Client_latest.zip";
+const DOWNLOAD_LATEST = "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21/YuraRBMonitor_Client_v1.21.zip";
 
 const translations = {
   uk: {
