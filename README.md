@@ -4,12 +4,12 @@
 
 ### Lineage II High Five Raid Boss Timer • OBS/OCR • Overlay • Live RB Map
 
-[![Latest Release](https://img.shields.io/github/v/release/Lineage-Script/Lineage2-RB-Monitor-BohPts?label=release)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/latest)
+[![Latest Release](https://img.shields.io/badge/stable-v1.21-blue)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21)
 [![Downloads](https://img.shields.io/github/downloads/Lineage-Script/Lineage2-RB-Monitor-BohPts/total?label=downloads)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)
 [![Website](https://img.shields.io/badge/website-lineage--script.com-gold)](https://lineage-script.com/)
-[![Windows](https://img.shields.io/badge/platform-Windows-0078D6)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/latest)
+[![Windows](https://img.shields.io/badge/platform-Windows-0078D6)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21)
 
-**[Website](https://lineage-script.com/) • [Download latest Windows build](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/latest/download/YuraRBMonitor_Client_latest.zip) • [Releases](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)**
+**[Website](https://lineage-script.com/) • [Download v1.21 Stable](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21/YuraRBMonitor_Client_v1.21.zip) • [Releases](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)**
 
 </div>
 
@@ -52,9 +52,9 @@ It is designed to reduce manual timer tracking while keeping the workflow focuse
 
 ## Download
 
-### Latest Windows build
+### v1.21 Stable — manual installation
 
-**[Download YuraRBMonitor_Client_latest.zip](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/latest/download/YuraRBMonitor_Client_latest.zip)**
+**[Download YuraRBMonitor_Client_v1.21.zip](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21/YuraRBMonitor_Client_v1.21.zip)**
 
 After downloading:
 
@@ -63,6 +63,8 @@ After downloading:
 3. Start `YuraRB_Launcher.exe`.
 4. Install/check OBS, Python and Tesseract from the launcher if required.
 5. Configure the OBS source and system-chat capture area.
+
+**Upgrading from v1.20:** Extract v1.21 into a separate directory and use the [settings-migration script](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21/INSTALL_V121_PRESERVE_SETTINGS.ps1) to preserve OBS, OCR, and overlay settings. Review the [v1.21 release notes](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21) for migration instructions and the SHA-256 checksums. Automatic v1.20-to-v1.21 upgrades are not enabled until the legacy updater is verified.
 
 ## How it works
 
