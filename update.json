@@ -1,11 +1,11 @@
 {
-  "version": "v1.21",
-  "min_supported_version": "v1.17",
-  "force_update": false,
-  "download_url": "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21/YuraRBMonitor_Client_v1.21.zip",
-  "notes_uk": "ТЕСТ У ПІСОЧНИЦІ: v1.21; не використовувати для робочих клієнтів.",
-  "notes_ru": "ТЕСТ В ПЕСОЧНИЦЕ: v1.21; не использовать в рабочих клиентах.",
-  "notes_en": "SANDBOX QA ONLY: v1.21; not for production clients.",
-  "required": false,
-  "zip_sha256": "369BE4FF36DCBEBCBD4D624F3E89CF052E3EF55BC5DAD50AE8DB461FCF79F5D1"
+    "version":  "v1.21",
+    "min_supported_version":  "v1.17",
+    "force_update":  false,
+    "download_url":  "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21-qa-v3-slashfix-20261203/YuraRBMonitor_Client_v1.21_PATCH_QA_SLASHFIX.zip",
+    "notes_uk":  "ТЕСТ У ПІСОЧНИЦІ: v1.21; не використовувати для робочих клієнтів.",
+    "notes_ru":  "ТЕСТ В ПЕСОЧНИЦЕ: v1.21; не использовать в рабочих клиентах.",
+    "notes_en":  "SANDBOX QA ONLY: v1.21; not for production clients.",
+    "required":  false,
+    "zip_sha256":  "CBBE1E9BC618684B8C87788218CD643DC8CC69715D79344F4A74249FA5FEC7DA"
 }
