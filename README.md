@@ -16,7 +16,7 @@
 </div>
 
 > [!NOTE]
-> **v1.21.1 is available for voluntary update.** 144 local automated tests passed. A real-user upgrade from v1.20 has not yet been verified. Back up your old installation and settings first. Older releases remain available.
+> **Updating to v1.21.1 is mandatory for older versions.** 144 local automated tests passed. A real-user upgrade from v1.20 has not yet been verified. Back up your old installation and settings first. Older releases remain available.
 
 ## 🇺🇦 Менше рутини. Більше гри.
 
@@ -51,7 +51,7 @@ YURA RB Monitor — інформаційний лаунчер для Lineage 2 H
 
 ## Download and setup
 
-1. Download the [v1.21.1 Windows ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.1/YuraRBMonitor_Client_v1.21.1.zip) or choose the voluntary update in the launcher when offered. Keep your old installation and settings backed up.
+1. Download the [v1.21.1 Windows ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.1/YuraRBMonitor_Client_v1.21.1.zip) or follow the required update prompt in the launcher. Keep your old installation and settings backed up.
 2. If auto-update fails or you prefer manual setup, extract the full ZIP into a separate folder. Do not run executables directly from the archive or overwrite your previous installation.
 3. Launch `YuraRB_Launcher.exe`. Install/check OBS, Python and Tesseract from the launcher as needed for the raid-boss monitor.
 4. Keep the old version until you confirm the new launcher, license and settings work. [Previous v1.21 release](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21) · [Previous v1.20 release](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.20).
