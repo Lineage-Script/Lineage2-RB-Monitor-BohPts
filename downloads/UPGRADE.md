@@ -1,36 +1,34 @@
-# YURA RB Monitor — v1.21.1 upgrade
+# YURA RB Monitor — v1.21.2 installation / Оновлення / Обновление
 
-[Download the standalone upgrader (.exe)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/raw/refs/heads/main/downloads/YuraRB_Upgrade_v1.21.1.exe) · [Source code](./YuraUpgrade.cs)
+[Download official v1.21.2 ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.2/YuraRBMonitor_Client_v1.21.2.zip) · [Release notes](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21.2)
 
-SHA-256: `7B5ADD8613C95F62C86049180C8E3BF4B7BDA54A77DD3A0E367BC3D8A18AC76E` (16,384 bytes). The upgrader is unsigned. Use the official download only; do not disable Windows security. If your security policy blocks it, use the ZIP installation method below instead.
+SHA-256: `88A58C332E7698FFEFAE1D174A6181A769D5EE0C9EFB4B4C3B1782DA1A8F18E8` (277,747,051 bytes). Executables are unsigned; do not disable Windows security.
 
 ## 🇺🇦 Українською
-1. Закрий YURA RB Monitor та лаунчер. Гру/OBS закривати не потрібно.
-2. Завантаж інсталятор і запусти його. Вибери папку, де є YuraRB_Launcher.exe та l2monitor.exe, і підтвердь оновлення.
-3. Інсталятор завантажить офіційний ZIP (278 МБ), перевірить SHA-256 і файли, перенесе налаштування та збереже стару папку як BACKUP. Після завершення запропонує відкрити v1.21.1.
-4. Якщо не можеш встановити, завантаж [офіційний ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.1/YuraRBMonitor_Client_v1.21.1.zip) та розпакуй в **нову** папку. Стару папку не видаляй; налаштування можна відновити в новому лаунчері. Не копіюй поверх нової версії весь старий config.json, бо він містить стару версію.
-   
-Примусове оновлення вимкнено. Старий вбудований оновлювач v1.20 може аварійно закриватися. Окремий інсталятор перевірено на ізольованій копії оригінальних бінарних файлів v1.20 із тестовими налаштуваннями. Інші версії та інші ПК ще не перевірені.
+1. Закрий лише YURA RB Monitor та лаунчер, збережи стару папку й налаштування.
+2. Якщо кнопка оновлення не працює, завантаж повний ZIP v1.21.2 за посиланням вище.
+3. Розпакуй у **нову** папку, запусти YuraRB_Launcher.exe. Перевір ліцензію та налаштування OBS/оверлею у візуальному редакторі.
+4. Не видаляй стару папку, доки новий клієнт не працюватиме. Не копіюй весь старий config.json поверх нового.
+
+Оновлення добровільне. Старий v1.21.1 інсталятор не використовувати — він завантажує попередній реліз з відомою помилкою запуску. Вбудоване оновлення з v1.20 ще не підтверджено на всіх ПК.
 
 ## 🇷🇺 По-русски
-1. Закрой YURA RB Monitor и лаунчер. Игру и OBS закрывать не нужно.
-2. Скачай установщик, запусти его, выбери папку старого клиента с YuraRB_Launcher.exe и l2monitor.exe, подтверди.
-3. Установщик скачает официальный ZIP (278 МБ), проверит контрольную сумму и файлы, перенесёт настройки и сохранит полную копию старой папки BACKUP. После установки предложит открыть v1.21.1.
-4. Если установка недоступна, распакуй [официальный ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.1/YuraRBMonitor_Client_v1.21.1.zip) в **новую** папку, не удаляй старую и заново настрой новый лаунчер. Не заменяй его config.json старым целиком.
+1. Закрой только YURA RB Monitor и лаунчер, сохрани старую папку и настройки.
+2. Если кнопка обновления не работает, скачай полный ZIP v1.21.2 по ссылке выше.
+3. Распакуй в **новую** папку и запусти YuraRB_Launcher.exe. Проверь лицензию и настройки OBS/оверлея в визуальном редакторе.
+4. Не удаляй старую папку до подтверждения работы новой версии. Не заменяй весь новый config.json старым.
 
-Обновление необязательное. Старый встроенный обновлятор v1.20 может аварийно закрываться. Отдельный установщик проверен на изолированной копии оригинальных бинарных файлов v1.20 с тестовыми настройками; другие версии и ПК ещё не проверены.
+Обновление добровольное. Старый установщик v1.21.1 не использовать — он скачивает предыдущий релиз с известной ошибкой запуска. Встроенное обновление v1.20 не проверено на всех ПК.
 
 ## 🇬🇧 English
-1. Close YURA Launcher and Monitor (no need to close game or OBS).
-2. Download the upgrader, run it, choose the existing folder containing YuraRB_Launcher.exe and l2monitor.exe, confirm.
-3. It downloads the official 278 MB ZIP, verifies the package and bundled files, merges settings and keeps the entire old folder as BACKUP. It offers to open v1.21.1 when finished.
-4. If it cannot install, extract the [official ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.1/YuraRBMonitor_Client_v1.21.1.zip) to a **new** folder. Keep your old folder and configure the new launcher. Do not wholesale replace the new config.json with the old one.
+1. Close only YURA Launcher and Monitor. Keep your old folder and settings backed up.
+2. If the Update button does not work, download the full v1.21.2 ZIP above.
+3. Extract to a **new** folder and run YuraRB_Launcher.exe. Verify your license, OBS and visual overlay settings.
+4. Keep the old installation until the new client works. Do not wholesale replace the new config.json with the old one.
 
-Updating is optional. The legacy v1.20 embedded updater may crash. The standalone upgrader was tested against an isolated copy of original v1.20 binaries using synthetic settings; other PCs and versions remain unverified.
+Updating is optional. Do not use the standalone v1.21.1 upgrader, which downloads a version with a known startup issue. The legacy v1.20 updater has not been verified on all PCs.
 
 ### Verification
-PowerShell (read-only):
 ```powershell
-Get-FileHash .\YuraRB_Upgrade_v1.21.1.exe -Algorithm SHA256
+Get-FileHash .\\YuraRBMonitor_Client_v1.21.2.zip -Algorithm SHA256
 ```
-The original ZIP remains unchanged. The tool does not bypass Windows security or require game or translation credentials. Use launcher functionality only where permitted by your server rules.
