@@ -81,11 +81,11 @@ button,a{-webkit-tap-highlight-color:transparent}
 .main-nav a:hover{color:var(--gold-bright)}
 .main-nav a:hover:after{transform:scaleX(1)}
 .lang-switch{display:flex;gap:6px}
-.lang-switch button{
+.lang-switch a{
   width:38px;height:34px;border-radius:9px;border:1px solid var(--line);background:rgba(13,12,10,.72);
   color:#a79b89;font-size:11px;font-weight:800;cursor:pointer;transition:.2s;
 }
-.lang-switch button:hover,.lang-switch button.active{color:#171006;background:linear-gradient(180deg,#ffdc89,#c38b2a);border-color:#f4c45d;box-shadow:0 0 22px rgba(214,169,67,.18)}
+.lang-switch a:hover,.lang-switch a.active{color:#171006;background:linear-gradient(180deg,#ffdc89,#c38b2a);border-color:#f4c45d;box-shadow:0 0 22px rgba(214,169,67,.18)}
 .menu-toggle{display:none;margin-left:auto;background:none;border:0;width:42px;height:42px;padding:9px;cursor:pointer}
 .menu-toggle span:not(.sr-only){display:block;height:2px;background:#e7c879;margin:5px 0;transition:.25s}
 .hero{min-height:100svh;display:flex;align-items:center;padding-top:128px;padding-bottom:92px;isolation:isolate}
@@ -375,7 +375,7 @@ h1 span,h2 span{
   .section{padding:74px 0}
   .site-header .brand-copy{display:none}
   .header-inner{height:66px}
-  .lang-switch button{width:34px;height:32px}
+  .lang-switch a{width:34px;height:32px}
   .hero{padding-top:96px;padding-bottom:76px}
   h1{font-size:clamp(37px,12vw,52px)}
   .hero-lead{font-size:15px}
@@ -810,3 +810,24 @@ h1 span,h2 span{
 .rb-atlas-details{grid-template-columns:1fr}
 .rb-atlas-details div{min-height:0}
 }
+
+.lang-switch a{display:grid;place-items:center;text-decoration:none}
+.release-section{background:radial-gradient(ellipse at 50% 0%,rgba(214,169,67,.10),transparent 70%)}
+.release-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.release-preview figure{min-width:0;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.release-preview img{display:block;width:100%;height:auto;aspect-ratio:1180/664;object-fit:contain}
+.release-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.release-card{min-width:0;padding:24px 20px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(155deg,rgba(32,25,13,.96),var(--panel));box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.release-number{display:block;font-size:13px;letter-spacing:.1em;font-weight:800;color:var(--gold-bright);margin-bottom:18px}
+.release-card h3{font-size:20px;margin:0 0 10px;color:var(--text)}
+.release-card p,.release-notice p{line-height:1.6;color:var(--muted);margin:0}
+.release-notice{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:20px;margin-top:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.release-notice .btn{flex-shrink:0}
+.site-footer nav{max-width:100%;line-height:1.5}
+@media(max-width:950px){.release-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.release-grid,.release-preview{grid-template-columns:1fr}.release-notice{align-items:stretch;flex-direction:column}.release-notice .btn{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.release-card{animation:none!important;transition:none!important}}
+
+/* Keep the decorative aura inside the hero viewport. */
+.hero{overflow:clip}
+html{overflow-x:clip}

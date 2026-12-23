@@ -1,4 +1,4 @@
-const DOWNLOAD_LATEST = "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21/YuraRBMonitor_Client_v1.21.zip";
+const DOWNLOAD_LATEST = "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases";
 
 const translations = {
   uk: {
@@ -252,24 +252,25 @@ const translations = {
   }
 };
 
+Object.entries({"uk":{"title":"YURA RB Monitor — таймер РБ і карта Lineage 2 High Five","desc":"Таймер респу рейд-босів Lineage 2 High Five, спільна онлайн-карта РБ, довідник маршрутів та ігровий оверлей. Завантаження для Windows.","heroTitle":"Таймери РБ та карта<br><span>Lineage 2 High Five</span>","heroLead":"Знайди рейд-боса, переглянь маршрут і тримай активні таймери перед очима. Yura RB Monitor використовує OBS/OCR для видимого системного чату й синхронізує таймери на онлайн-карті.","previewBadge":"YURA RB MONITOR · WINDOWS · LINEAGE II","heroPrimary":"Завантажити з GitHub","download":"Як це працює","releaseNav":"Оновлення","releaseBadge":"ПОПЕРЕДНІЙ ОГЛЯД · v1.21.1","releaseTitle":"Більше зручності.<br><span>Менше зайвих дій.</span>","releaseLead":"Готуємо наступне оновлення. Нижче — можливості тестової збірки, а не обіцянка доступності у завантаженій версії.","release1":"Оновлений лаунчер","release1Text":"Новий фентезі-інтерфейс, випадкові фони та делікатні ефекти кнопок.","release2":"Точніша зона чату","release2Text":"Масштабування колесом миші й переміщення кадру допомагають точніше вибрати область видимого чату.","release3":"Переклад чату · експеримент","release3Text":"Тестується окремий оверлей із словником термінів Lineage II, збереженням ніків та чисел і приглушенням повторів. Підтримка залежить від сервісу перекладу та правил сервера.","release4":"Оновлення з v1.20","release4Text":"Чинний канал автооновлення поки v1.20. v1.21 доступна як окрема старіша ручна збірка; v1.21.1 готується та не є опублікованою версією.","releaseNotice":"Вебпереклад чату залишається експериментальним до перевірки сумісності та уточнення правил сервера. Не запускайте його без дозволу сервера.","releaseAction":"Переглянути опубліковані версії"},"ru":{"title":"YURA RB Monitor — таймер РБ и карта Lineage 2 High Five","desc":"Таймер респа рейд-боссов Lineage 2 High Five, общая онлайн-карта РБ, гайды по маршрутам и игровой оверлей. Скачать для Windows.","heroTitle":"Таймеры РБ и карта<br><span>Lineage 2 High Five</span>","heroLead":"Найди рейд-босса, посмотри маршрут и держи активные таймеры перед глазами. Yura RB Monitor использует OBS/OCR для видимого системного чата и синхронизирует таймеры на онлайн-карте.","previewBadge":"YURA RB MONITOR · WINDOWS · LINEAGE II","heroPrimary":"Скачать с GitHub","download":"Как это работает","releaseNav":"Обновления","releaseBadge":"ПРЕДВАРИТЕЛЬНЫЙ ОБЗОР · v1.21.1","releaseTitle":"Больше удобства.<br><span>Меньше лишних действий.</span>","releaseLead":"Готовим следующее обновление. Ниже — возможности тестовой сборки, а не обещание доступности в загруженной версии.","release1":"Обновлённый лаунчер","release1Text":"Новый фэнтези-интерфейс, случайные фоны и деликатные эффекты кнопок.","release2":"Точная зона чата","release2Text":"Масштабирование колёсиком мыши и перемещение кадра помогают точнее выбрать область видимого чата.","release3":"Перевод чата · эксперимент","release3Text":"Тестируется отдельный оверлей со словарём терминов Lineage II, сохранением ников и чисел, подавлением повторов. Поддержка зависит от сервиса перевода и правил сервера.","release4":"Обновление с v1.20","release4Text":"Текущий канал автообновления пока v1.20. v1.21 доступна как отдельная ранняя ручная сборка; v1.21.1 готовится и не опубликована.","releaseNotice":"Веб-перевод чата остаётся экспериментальным до проверки совместимости и уточнения правил сервера. Не используйте его без разрешения сервера.","releaseAction":"Посмотреть опубликованные версии"},"en":{"title":"YURA RB Monitor — Lineage 2 High Five Raid Boss Timer & Map","desc":"Lineage 2 High Five raid boss respawn timers, a shared online RB map, route guides and an in-game overlay. Download for Windows.","heroTitle":"Raid Boss timers & map<br><span>Lineage 2 High Five</span>","heroLead":"Find raid bosses, preview routes and keep active timers in sight. Yura RB Monitor uses OBS/OCR for visible system chat and synchronizes timers on a shared map.","previewBadge":"YURA RB MONITOR · WINDOWS · LINEAGE II","heroPrimary":"Download from GitHub","download":"See how it works","releaseNav":"Updates","releaseBadge":"PREVIEW · v1.21.1","releaseTitle":"More convenience.<br><span>Fewer steps.</span>","releaseLead":"The next update is in preparation. These are test-build features, not a promise that they are available in the currently downloadable build.","release1":"Redesigned launcher","release1Text":"A fantasy-inspired interface, randomized backgrounds and subtle button effects.","release2":"Precise capture region","release2Text":"Mouse-wheel zoom and frame panning make selecting the visible chat region easier.","release3":"Chat translation · experimental","release3Text":"A separate overlay is being tested with a Lineage II glossary, nickname and number preservation, and duplicate suppression. Availability depends on translation providers and server rules.","release4":"Updating from v1.20","release4Text":"The automatic update channel is currently v1.20. An earlier v1.21 manual build is available separately; v1.21.1 is in preparation and has not been released.","releaseNotice":"Browser-chat translation remains experimental pending compatibility testing and clarification of server rules. Do not use it without server authorization.","releaseAction":"View published releases"}}).forEach(([lang, strings]) => Object.assign(translations[lang], strings));
 const seoMeta = {
   uk: {
-    title:"Карта РБ Л2 BohPts x500 — Lineage 2 High Five Raid Boss Timer | Yura RB Monitor",
-    description:"Карта РБ Л2 та таймер рейд-босів для Lineage 2 High Five / BohPts x500. OBS OCR, таймер респу, overlay, координати босів і жива онлайн-карта РБ.",
+    title:"YURA RB Monitor — таймер РБ і карта Lineage 2 High Five",
+    description:"Таймер респу рейд-босів Lineage 2 High Five, спільна онлайн-карта РБ, довідник маршрутів та ігровий оверлей. Завантаження для Windows.",
     canonical:"https://lineage-script.com/",
-    image:"https://lineage-script.com/assets/launcher-uk.webp"
+    image:"https://lineage-script.com/assets/launcher-v1211-demo.webp"
   },
   ru: {
-    title:"Карта РБ Л2 BohPts x500 — таймер рейд-боссов Lineage 2 High Five | Yura RB Monitor",
-    description:"Карта РБ Л2 и таймер рейд-боссов Lineage 2 High Five для BohPts x500: OBS OCR, таймер респа, overlay, координаты боссов и онлайн-карта РБ.",
+    title:"YURA RB Monitor — таймер РБ и карта Lineage 2 High Five",
+    description:"Таймер респа рейд-боссов Lineage 2 High Five, общая онлайн-карта РБ, гайды по маршрутам и игровой оверлей. Скачать для Windows.",
     canonical:"https://lineage-script.com/ru.html",
-    image:"https://lineage-script.com/assets/launcher-ru.webp"
+    image:"https://lineage-script.com/assets/launcher-v1211-demo.webp"
   },
   en: {
-    title:"Lineage 2 High Five Raid Boss Timer & RB Map — BohPts x500 | Yura RB Monitor",
-    description:"Lineage 2 High Five raid boss timer and live RB map for BohPts x500 with OBS OCR, respawn timers, in-game overlay, boss coordinates and synchronized map status.",
+    title:"YURA RB Monitor — Lineage 2 High Five Raid Boss Timer & Map",
+    description:"Lineage 2 High Five raid boss respawn timers, a shared online RB map, route guides and an in-game overlay. Download for Windows.",
     canonical:"https://lineage-script.com/en.html",
-    image:"https://lineage-script.com/assets/launcher-en.webp"
+    image:"https://lineage-script.com/assets/launcher-v1211-demo.webp"
   }
 };
 
@@ -513,7 +514,7 @@ installSeoSection();
   grid.after(row);
 })();
 
-langButtons.forEach(btn => btn.addEventListener("click", () => setLanguage(btn.dataset.lang)));
+// Language links navigate to server-rendered localized pages.
 const queryLang = new URLSearchParams(window.location.search).get("lang");
 const path = window.location.pathname.toLowerCase();
 const pathLang = path.endsWith("/ru.html")
@@ -521,9 +522,7 @@ const pathLang = path.endsWith("/ru.html")
   : path.endsWith("/en.html")
     ? "en"
     : null;
-const initialLang = ["uk","ru","en"].includes(queryLang)
-  ? queryLang
-  : (pathLang || localStorage.getItem("yura-site-lang") || "uk");
+const initialLang = pathLang || "uk";
 setLanguage(initialLang);
 
 const header = document.querySelector(".site-header");
