@@ -1,0 +1,11 @@
+{
+  "version": "v1.21.5",
+  "min_supported_version": "v0.0.0",
+  "force_update": false,
+  "required": false,
+  "download_url": "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.5/YuraRBMonitor_Client_v1.21.5.zip",
+  "zip_sha256": "5c742f03580a777e7e5ecc2666af71d0524aacf3fd10b6cd82d3df9800ab1b9c",
+  "notes_uk": "Перевірка оновлення v1.21.4 → v1.21.5 на окремій копії.",
+  "notes_ru": "Проверка обновления v1.21.4 → v1.21.5.",
+  "notes_en": "Isolated native updater validation."
+}
