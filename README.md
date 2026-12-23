@@ -4,10 +4,10 @@
 ### Lineage II High Five · Timers, boss routes and a shared map
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)
-[![Release v1.21.2](https://img.shields.io/badge/release-v1.21.2-gold?style=for-the-badge)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21.2)
+[![Release v1.21.5](https://img.shields.io/badge/release-v1.21.5-gold?style=for-the-badge)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21.5)
 [![Downloads](https://img.shields.io/github/downloads/Lineage-Script/Lineage2-RB-Monitor-BohPts/total?style=for-the-badge&label=downloads)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)
 
-**[Завантажити v1.21.2 / Download](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.2/YuraRBMonitor_Client_v1.21.2.zip) · [Website & guide](https://lineage-script.com/#rb-guide) · [All releases](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)**
+**[Завантажити v1.21.5 / Download](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.5/YuraRBMonitor_Client_v1.21.5.zip) · [Website & guide](https://lineage-script.com/#rb-guide) · [All releases](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)**
 
 ![Preview of the redesigned YURA RB Monitor v1.21.1 launcher, demo device](assets/launcher-v1211-demo.webp)
 
@@ -16,14 +16,14 @@
 </div>
 
 > [!NOTE]
-> **v1.21.2 fixes the clean-install startup error in v1.21.1.** A clean extracted launcher was verified with integrity and license checks enabled. Updates remain optional; if v1.20 closes without updating, download the new ZIP and follow the installation guide.
+> **v1.21.5: native in-app updater and multilingual OBS capture.** Clean startup and the full v1.21.4 → v1.21.5 in-app update passed, with settings and a full backup preserved. Legacy v1.20–v1.21.3 users need a one-time manual installation in a new folder; do not overwrite the old one.
 
 ## 🇺🇦 Менше рутини. Більше гри.
 
 YURA RB Monitor — інформаційний помічник для Lineage 2 High Five. Знайди потрібного рейд-боса, перевір час респу й маршрут, не перемикаючи зайві вікна. Спільна онлайн-карта об’єднує таймери, локації та підказки, куди телепортуватися. Підтримувані системні повідомлення автоматично запускають таймери.
 
-**Нове у v1.21.2:**
-- Виправлено помилку запуску офіційного EXE, позицію оверлею при масштабуванні Windows, вибір джерела OBS і дублювання монітора.
+**Нове у v1.21.5:**
+- Новий вбудований оновлювач без PowerShell: SHA-256, резервна копія, перезапуск та аварійний відкат; OBS знаходить джерело Lineage II незалежно від мови.
 - Оновлений темний дизайн із 10 випадковими фентезі-фонами та плавними ефектами кнопок.
 - Точніша й простіша настройка області чату: вибір мишкою, збільшення та переміщення зображення.
 - Спілкування різними мовами: експериментальний автоматичний переклад видимого вебчату у вибрану мову, зі словником термінів Lineage II.
@@ -36,7 +36,7 @@ YURA RB Monitor — інформаційний помічник для Lineage 2
 | Raid Boss timers | Track supported boss events automatically without manual stopwatches |
 | Live RB Map | Find bosses, see current timers and plan a route |
 | Overlay | Keep timers in sight without switching windows |
-| v1.21.2 | Startup fix, unified visual overlay editor, redesigned launcher and experimental automatic web chat translation |
+| v1.21.5 | Native updater, multilingual OBS detection, visual overlay editor and experimental chat translation |
 
 <div align="center">
 
@@ -50,19 +50,19 @@ YURA RB Monitor — інформаційний помічник для Lineage 2
 
 Следи за временем респа, находи рейд-боссов Lineage 2 High Five по названию и проверяй маршруты на общей карте. Поддерживаемые системные сообщения автоматически запускают таймеры. В v1.21.1 — обновлённый дизайн, удобный выбор области чата и экспериментальный автоматический перевод видимого веб-чата.
 
-## Upgrade existing client → v1.21.2 / Оновлення / Обновление
+## Upgrade existing client → v1.21.5 / Оновлення / Обновление
 
-[Upgrade guide (UA/RU/EN)](./downloads/UPGRADE.md). If your old launcher can update, use its Update button. If v1.20 closes without updating, download the full v1.21.2 ZIP and extract it into a separate folder. Keep the old installation and settings. The old v1.21.1 standalone upgrader is superseded and must not be used for v1.21.2. The legacy in-app migration is not verified on all PCs.
+[Upgrade guide (UA/RU/EN)](./downloads/UPGRADE.md). For v1.20–v1.21.3, download the full v1.21.5 ZIP once and extract it into a separate folder. Keep the old installation and settings. The old standalone upgrader is superseded. Future v1.21.5+ updates use the new in-app updater; the v1.21.4 → v1.21.5 path was verified.
 
 ## Download and setup
 
-1. Download the [v1.21.2 Windows ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.2/YuraRBMonitor_Client_v1.21.2.zip) for a fresh installation or manual upgrade. Keep your old installation and settings backed up.
+1. Download the [v1.21.5 Windows ZIP](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.5/YuraRBMonitor_Client_v1.21.5.zip) for a fresh installation or manual upgrade. Keep your old installation and settings backed up.
 2. If auto-update fails or you prefer manual setup, extract the full ZIP into a separate folder. Do not run executables directly from the archive or overwrite your previous installation.
 3. Launch `YuraRB_Launcher.exe`. Install/check OBS, Python and Tesseract from the launcher as needed for the raid-boss monitor.
 4. Keep the old version until you confirm the new launcher, license and settings work. [Previous v1.21 release](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21) · [Previous v1.20 release](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.20).
-5. Verify the ZIP SHA-256 before installation: `88A58C332E7698FFEFAE1D174A6181A769D5EE0C9EFB4B4C3B1782DA1A8F18E8`.
+5. Verify the ZIP SHA-256 before installation: `5C742F03580A777E7E5ECC2666AF71D0524AACF3FD10B6CD82D3DF9800AB1B9C`.
 
-**Feedback welcome:** tell us your launcher version, Windows edition, whether updating or installing manually, and what worked or failed. A real-world legacy migration is still unverified; help us identify issues on different PCs. Do not share license/API keys, account details or private messages.
+**Feedback welcome:** tell us your launcher version, Windows edition, whether updating or installing manually, and what worked or failed. The new updater passed a real Windows update test; migration through the old v1.20–v1.21.3 updater is not supported. Help us identify issues on different PCs. Do not share license/API keys, account details or private messages.
 
 ## How it works & server rules
 
