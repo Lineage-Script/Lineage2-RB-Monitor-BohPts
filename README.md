@@ -1,7 +1,7 @@
 <div align="center">
 
 # YURA RB MONITOR
-### Lineage II High Five — Raid Boss Timer · Live Map · Windows Overlay
+### Lineage II High Five · Timers, boss routes and a shared map
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases)
 [![Release v1.21.1](https://img.shields.io/badge/release-v1.21.1-gold?style=for-the-badge)](https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/tag/v1.21.1)
@@ -20,22 +20,22 @@
 
 ## 🇺🇦 Менше рутини. Більше гри.
 
-YURA RB Monitor — інформаційний лаунчер для Lineage 2 High Five: розпізнає системний чат через OBS/OCR, показує таймери рейд-босів поверх гри та синхронізує їх з онлайн-картою. Інтерактивний довідник містить локації, телепорти та маршрути.
+YURA RB Monitor — інформаційний помічник для Lineage 2 High Five. Знайди потрібного рейд-боса, перевір час респу й маршрут, не перемикаючи зайві вікна. Спільна онлайн-карта об’єднує таймери, локації та підказки, куди телепортуватися. Підтримувані системні повідомлення автоматично запускають таймери.
 
 **Нове у v1.21.1:**
-- Новий темний дизайн, об’ємний логотип, 10 випадкових фонових зображень і легкі анімації кнопок.
-- Візуальний вибір зони чату із масштабуванням колесом та переміщенням кадру.
-- Експериментальний переклад видимого вебчату BoHpts: власний акаунт, вибір мови, особистий API-ключ (Google, Azure або Lara), словник L2.
-- Оверлей перекладу з налаштовуваною клавішею. Приховуєш його — нові запити зупиняються; повтори фільтруються.
+- Оновлений темний дизайн із 10 випадковими фентезі-фонами та плавними ефектами кнопок.
+- Точніша й простіша настройка області чату: вибір мишкою, збільшення та переміщення зображення.
+- Спілкування різними мовами: експериментальний автоматичний переклад видимого вебчату у вибрану мову, зі словником термінів Lineage II.
+- Переклад можна показувати або приховувати гарячою клавішею; приховування зупиняє нові запити.
 
 ## 🇬🇧 Built for raid awareness
 
 | Feature | What you get |
 | --- | --- |
-| Raid Boss timers | OBS + OCR recognition of visible system chat and respawn events |
-| Live RB Map | Search, status, shared timer view and boss navigation guide |
-| Overlay | Adjustable position, colour and scale |
-| v1.21.1 | Redesigned launcher, visual capture-zone selector and experimental visible web chat translation |
+| Raid Boss timers | Track supported boss events automatically without manual stopwatches |
+| Live RB Map | Find bosses, see current timers and plan a route |
+| Overlay | Keep timers in sight without switching windows |
+| v1.21.1 | Redesigned launcher, easier chat-area selection and experimental automatic web chat translation |
 
 <div align="center">
 
@@ -47,7 +47,7 @@ YURA RB Monitor — інформаційний лаунчер для Lineage 2 H
 
 ## 🇷🇺 Основные возможности
 
-Таймеры рейд-боссов Lineage 2 High Five, распознавание системного чата через OBS/OCR, настраиваемый оверлей, онлайн-карта и справочник РБ. В v1.21.1 — новый дизайн, визуальный выбор области и экспериментальный перевод видимого веб-чата BoHpts.
+Следи за временем респа, находи рейд-боссов Lineage 2 High Five по названию и проверяй маршруты на общей карте. Поддерживаемые системные сообщения автоматически запускают таймеры. В v1.21.1 — обновлённый дизайн, удобный выбор области чата и экспериментальный автоматический перевод видимого веб-чата.
 
 ## Download and setup
 
@@ -59,14 +59,14 @@ YURA RB Monitor — інформаційний лаунчер для Lineage 2 H
 
 **Feedback welcome:** tell us your launcher version, Windows edition, whether updating or installing manually, and what worked or failed. A real-world legacy migration is still unverified; help us identify issues on different PCs. Do not share license/API keys, account details or private messages.
 
-## How the two features work
+## How it works & server rules
 
 ```text
 RB timers: Lineage II system chat → OBS capture → OCR → timers → overlay + live map
 Experimental web chat: visible BoHpts chat → user-paired Chrome extension → local L2 glossary / personal translator → separate overlay
 ```
 
-The experimental web chat translation is a separate feature, not a replacement for raid-boss OCR. It requires Chrome, manual user approval of the local test extension, a signed-in account, an active YURA license and the user's own translation provider account. Provider limits and billing apply. Read the server's rules and obtain clarification before enabling third-party software; no guarantee of anti-cheat or server approval is claimed. The launcher does not control your character or modify game memory.
+Boss timers automatically recognize supported messages in the visible system-chat image via OBS/OCR. The separate experimental web-chat feature automatically translates visible chat through a user-approved Chrome extension; it requires Chrome, a signed-in account, an active YURA license, and the user's own translation provider account and key (Google, Azure or Lara). Provider quotas and billing apply. Check the server's rules and obtain authorization from the administration before use. No approval from the server or protection from sanctions is claimed. The launcher does not control your character or modify game memory.
 
 ## Screenshots & guide
 
