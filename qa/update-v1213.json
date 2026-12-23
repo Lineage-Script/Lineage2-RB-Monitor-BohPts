@@ -1,0 +1,11 @@
+{
+  "version": "v1.21.3",
+  "min_supported_version": "v0.0.0",
+  "force_update": false,
+  "required": false,
+  "download_url": "https://github.com/Lineage-Script/Lineage2-RB-Monitor-BohPts/releases/download/v1.21.3/YuraRBMonitor_Client_v1.21.3.zip",
+  "zip_sha256": "cdbd1413232dcbcaaa024409c0966afc332845a88524c2859fb23f3923fbc69e",
+  "notes_uk": "Перевірка оновлення на ізольованій копії. OBS: автоматичний вибір джерела.",
+  "notes_ru": "Тест обновления на отдельной копии.",
+  "notes_en": "Isolated update validation."
+}
